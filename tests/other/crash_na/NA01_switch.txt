@@ -1,0 +1,7 @@
+func main() {
+    var num a = 1;
+    switch a {
+        case 1: println(1);
+        default: println(0);
+    }
+}

@@ -1,0 +1,5 @@
+func main() {
+    var symb a;
+    read(a);
+    println(a);
+}

@@ -1,0 +1,11 @@
+func if() {
+}
+func return() {
+}
+func f(num and) {
+}
+func main() {
+    var num while = 1;
+    var symb return = 'a';
+    var text text = "t";
+}

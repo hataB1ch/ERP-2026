@@ -1,0 +1,14 @@
+func g() {
+}
+func g() {
+}
+func h(num p) {
+    var num p;
+}
+func main() {
+    var num a = 1;
+    var num a = 2;
+    if true {
+        var num a = 3;
+    }
+}

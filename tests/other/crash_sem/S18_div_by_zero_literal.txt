@@ -1,0 +1,5 @@
+func main() {
+    var num a = 5;
+    println(a / 0);
+    println(a % 0);
+}

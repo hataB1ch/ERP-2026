@@ -1,0 +1,4 @@
+func main() {
+    var symb c = sign(300);
+    println(c);
+}

@@ -1,0 +1,6 @@
+func main() {
+    var num a = 32768;
+    var num b = -32768;
+    var num c = 0x8000;
+    var num d = 999999999999;
+}

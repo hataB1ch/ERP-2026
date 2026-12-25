@@ -1,0 +1,4 @@
+func main() {
+    for (var num i = 0; i < 3; inc i) {
+    }
+}

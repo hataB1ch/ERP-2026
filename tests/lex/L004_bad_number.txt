@@ -1,0 +1,3 @@
+func main() {
+    var num a = 0x12345;
+}

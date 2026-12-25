@@ -1,0 +1,7 @@
+func num abs(num x) {
+    return x;
+}
+func println(text s) {
+}
+func main() {
+}

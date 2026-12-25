@@ -1,0 +1,10 @@
+func main() {
+    var num x1 = 0b101;
+    var num x2 = 0o17;
+    var num x3 = 017;
+    var num x4 = 0xG1;
+    var num x5 = 0X1F;
+    var num x6 = 0x12345;
+    var num x7 = 1_000;
+    var num x8 = 0x;
+}

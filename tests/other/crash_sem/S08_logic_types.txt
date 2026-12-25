@@ -1,0 +1,8 @@
+func main() {
+    var num a = 1;
+    var logic f = true;
+    var logic r1 = a and true;
+    var logic r2 = not a;
+    var logic r3 = f or "x";
+    var logic r4 = a == f;
+}

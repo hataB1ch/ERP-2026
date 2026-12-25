@@ -1,0 +1,5 @@
+fuNc helper() {}
+func main() {
+    var num ac c = 1;
+    unknown = 5;
+}

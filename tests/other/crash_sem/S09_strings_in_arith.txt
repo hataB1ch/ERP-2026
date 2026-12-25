@@ -1,0 +1,9 @@
+func main() {
+    var text s = "a";
+    println(s * 2);
+    println(s + 1);
+    println(1 + s);
+    println(s - s);
+    println(-s);
+    println(s < s);
+}

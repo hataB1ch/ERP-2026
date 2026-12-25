@@ -1,0 +1,10 @@
+func main() {
+    var num a = 1;
+    a = a @ 2;
+    a = a # 2;
+    a = a $ 2;
+    a = a ~ 2;
+    a = a ? 2;
+    a = a & 2;
+    a = a | 2;
+}

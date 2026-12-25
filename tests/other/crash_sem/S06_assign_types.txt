@@ -1,0 +1,8 @@
+func main() {
+    var num a = "text";
+    var text t = 5;
+    var symb c = 5;
+    var logic f = 1;
+    a = 'c';
+    t = true;
+}

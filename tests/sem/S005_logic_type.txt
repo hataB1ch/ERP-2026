@@ -1,0 +1,3 @@
+func main() {
+    var logic f = 1 and true;
+}

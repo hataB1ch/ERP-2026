@@ -1,0 +1,8 @@
+func p() {
+    return 1;
+}
+func num q() {
+    return;
+}
+func main() {
+}

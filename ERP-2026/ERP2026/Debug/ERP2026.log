@@ -1,0 +1,56 @@
+﻿Сборка начата 13.12.2026 14:35:50.
+Уровень детализации журнала: Normal.     1>Проект "D:\bstu\КПО\ERP-2026\ERP-2026\ERP2026\ERP2026.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\ERP2026.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\ERP2026.tlog\unsuccessfulbuild".
+       ClCompile:
+         D:\VS\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /ZI /JMC /nologo /W4 /WX- /diagnostics:column /sdl /Od /Oy- /D WIN32 /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /permissive- /Fo"Debug\\" /Fd"Debug\vc143.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:prompt /source-charset:.1251 /execution-charset:.1251 ERP2026.cpp Error.cpp Gen.cpp FST.cpp GRB.cpp In.cpp IT.cpp Lex.cpp Log.cpp LT.cpp MFST.cpp Norm.cpp Out.cpp Parm.cpp Poliz.cpp Sem.cpp
+         ERP2026.cpp
+         Error.cpp
+         Gen.cpp
+         FST.cpp
+         GRB.cpp
+         In.cpp
+         IT.cpp
+         Lex.cpp
+         Log.cpp
+         LT.cpp
+         MFST.cpp
+         Norm.cpp
+         Out.cpp
+         Parm.cpp
+         Poliz.cpp
+         Sem.cpp
+         Создание кода...
+       Link:
+         D:\VS\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\link.exe /ERRORREPORT:PROMPT /OUT:"D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026.exe" /INCREMENTAL /ILK:"Debug\ERP2026.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026.lib" /MACHINE:X86 Debug\ERP2026.obj
+         Debug\Error.obj
+         Debug\Gen.obj
+         Debug\FST.obj
+         Debug\GRB.obj
+         Debug\In.obj
+         Debug\IT.obj
+         Debug\Lex.obj
+         Debug\Log.obj
+         Debug\LT.obj
+         Debug\MFST.obj
+         Debug\Norm.obj
+         Debug\Out.obj
+         Debug\Parm.obj
+         Debug\Poliz.obj
+         Debug\Sem.obj
+         ERP2026.vcxproj -> D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026.exe
+       TlogCleanup:
+         Следующие элементы будут удалены из tlogs, так как они были удалены из проекта или сборки: d:\bstu\kpo_course_project\ERP2026_clean\ERP2026\ERP2026.cpp.
+       FinalizeBuildStatus:
+         Файл "Debug\ERP2026.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\ERP2026.tlog\ERP2026.lastbuildstate".
+     1>Сборка проекта "D:\bstu\КПО\ERP-2026\ERP-2026\ERP2026\ERP2026.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:10.24

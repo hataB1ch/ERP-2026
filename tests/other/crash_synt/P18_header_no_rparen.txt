@@ -1,0 +1,4 @@
+func f(num a {
+}
+func main() {
+}

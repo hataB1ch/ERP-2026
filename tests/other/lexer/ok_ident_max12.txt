@@ -1,0 +1,4 @@
+func main() {
+    var num _a1234567890 = 1;
+    var num Alpha_Beta_9 = _a1234567890;
+}

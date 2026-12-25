@@ -1,0 +1,5 @@
+func num f() {
+    return 1
+}
+func main() {
+}

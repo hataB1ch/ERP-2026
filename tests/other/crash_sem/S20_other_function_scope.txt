@@ -1,0 +1,6 @@
+func f() {
+    var num q = 1;
+}
+func main() {
+    println(q);
+}

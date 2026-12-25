@@ -1,0 +1,5 @@
+func main() {
+    var num a = 1;
+    var num b = a ¸ 2;
+    var num c = a © 2;
+}

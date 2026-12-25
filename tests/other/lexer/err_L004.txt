@@ -1,0 +1,8 @@
+func main() {
+    var num a = 007;
+    var num b = 0x;
+    var num c = 0x1G;
+    var num d = 0X1F;
+    var num e = 0x00001;
+    var num f = 12abc;
+}

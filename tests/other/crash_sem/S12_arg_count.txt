@@ -1,0 +1,10 @@
+func num sq(num x) {
+    return x * x;
+}
+func main() {
+    println(sq(1, 2));
+    println(sq());
+    println(abs(1, 2));
+    println(pow(2));
+    println(leng());
+}

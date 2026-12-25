@@ -1,0 +1,13 @@
+func main() {
+    var symb c = 'a';
+    var logic f = true;
+    var text t = "s";
+    println(-c);
+    inc c;
+    dec t;
+    println(c + c);
+    println(f + f);
+    println(f < f);
+    println(not c);
+    println(t == t);
+}

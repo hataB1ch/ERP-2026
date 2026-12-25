@@ -1,0 +1,6 @@
+func main() {
+    println(later(1));
+}
+func num later(num x) {
+    return x;
+}

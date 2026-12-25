@@ -1,0 +1,12 @@
+func main() {
+    if true {
+        var num t = 1;
+    }
+    println(t);
+    var num i = 0;
+    while i < 3 {
+        var num inner = i;
+        inc i;
+    }
+    println(inner);
+}

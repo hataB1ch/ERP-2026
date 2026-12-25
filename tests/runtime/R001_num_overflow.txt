@@ -1,0 +1,5 @@
+func main() {
+    var num a = 32767;
+    a = a + 1;
+    println(a);
+}

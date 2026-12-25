@@ -1,0 +1,6 @@
+func main() {
+    var num a = -32767;
+    dec a;
+    println(a);
+    dec a;
+}

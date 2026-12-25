@@ -1,0 +1,5 @@
+func var() {}
+func main() {
+    var num func = 5;
+    var logic true = false;
+}

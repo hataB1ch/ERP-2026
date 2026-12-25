@@ -1,0 +1,4 @@
+func main() {
+    println(pow(2, 14));
+    println(pow(2, 15));
+}

@@ -1,0 +1,3 @@
+func main() {
+    var text s = "unclosed string;
+}

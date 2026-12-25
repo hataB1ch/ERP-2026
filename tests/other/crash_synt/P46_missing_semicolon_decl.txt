@@ -1,0 +1,4 @@
+func main() {
+    var num b = 1
+    b = 2;
+}

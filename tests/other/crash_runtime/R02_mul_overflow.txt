@@ -1,0 +1,4 @@
+func main() {
+    var num a = 20000;
+    println(a * 2);
+}

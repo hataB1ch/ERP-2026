@@ -1,0 +1,8 @@
+func main() {
+    var num x = 1;
+    x : 1;
+    var logic y = !true;
+    переменная = 5;
+    fooф = 2;
+    x = a[0];
+}

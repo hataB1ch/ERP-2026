@@ -1,0 +1,6 @@
+func main() {
+    if true {
+        var num x = 1;
+    }
+    println(x);
+}

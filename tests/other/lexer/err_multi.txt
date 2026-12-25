@@ -1,0 +1,7 @@
+func main() {
+    var num a = 007;
+    var num b = 40000;
+    var logic c = !true;
+    var text d = "unclosed
+    var symb e = '¸';
+}

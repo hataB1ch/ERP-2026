@@ -1,0 +1,14 @@
+func main() {
+    var num a = 0;
+    var num b = 32767;
+    var num c = 0x0;
+    var num d = 0x001F;
+    var num e = 0x7fff;
+    var num f = 0x7FFF;
+    var symb s1 = 'a';
+    var symb s2 = 'А';
+    var logic b1 = true;
+    var logic b2 = false;
+    var text t1 = "";
+    var text t2 = "Привет, ERP";
+}

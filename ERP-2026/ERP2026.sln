@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37411.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ERP2026", "ERP2026\ERP2026.vcxproj", "{A1E2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ERP2026Lib", "ERP2026Lib\ERP2026Lib.vcxproj", "{B2F3C4D5-E6F7-4A8B-9C0D-1E2F3A4B5C6D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ERP2026Asm", "ERP2026Asm\ERP2026Asm.vcxproj", "{173493D2-7D4A-438C-A2FD-116042334DA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1E2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Debug|x86.ActiveCfg = Debug|Win32
+		{A1E2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Debug|x86.Build.0 = Debug|Win32
+		{A1E2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Release|x86.ActiveCfg = Release|Win32
+		{A1E2B3C4-D5E6-4F7A-8B9C-0D1E2F3A4B5C}.Release|x86.Build.0 = Release|Win32
+		{B2F3C4D5-E6F7-4A8B-9C0D-1E2F3A4B5C6D}.Debug|x86.ActiveCfg = Debug|Win32
+		{B2F3C4D5-E6F7-4A8B-9C0D-1E2F3A4B5C6D}.Debug|x86.Build.0 = Debug|Win32
+		{B2F3C4D5-E6F7-4A8B-9C0D-1E2F3A4B5C6D}.Release|x86.ActiveCfg = Release|Win32
+		{B2F3C4D5-E6F7-4A8B-9C0D-1E2F3A4B5C6D}.Release|x86.Build.0 = Release|Win32
+		{173493D2-7D4A-438C-A2FD-116042334DA0}.Debug|x86.ActiveCfg = Debug|Win32
+		{173493D2-7D4A-438C-A2FD-116042334DA0}.Debug|x86.Build.0 = Debug|Win32
+		{173493D2-7D4A-438C-A2FD-116042334DA0}.Release|x86.ActiveCfg = Release|Win32
+		{173493D2-7D4A-438C-A2FD-116042334DA0}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7E59E6A8-3351-4607-A0C5-04AFB0CDE022}
+	EndGlobalSection
+EndGlobal

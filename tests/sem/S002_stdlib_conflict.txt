@@ -1,0 +1,4 @@
+func abs() {
+}
+func main() {
+}

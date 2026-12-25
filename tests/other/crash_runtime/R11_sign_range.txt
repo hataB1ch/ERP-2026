@@ -1,0 +1,4 @@
+func main() {
+    var num n = 256;
+    println(sign(n));
+}

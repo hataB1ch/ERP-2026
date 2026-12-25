@@ -1,0 +1,5 @@
+func main() {
+    var num abcdefghijkl = 0;
+    var num abcdefghijklm = 1;
+    var num x_very_long_identifier = 2;
+}

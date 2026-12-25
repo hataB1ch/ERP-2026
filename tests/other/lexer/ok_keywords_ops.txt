@@ -1,0 +1,21 @@
+func num test(num a, symb b, logic c, text d) {
+	var text s = "abc";
+	var num x = 1;
+	if not c and (a == 1 or a != 2) and (a < 3 or a <= 4) and (a > 0 or a >= 0) {
+		x = x + 1;
+		x = x - 1;
+		inc x;
+		dec x;
+	} else {
+		while true {
+			continue;
+			break;
+		}
+	}
+	read(x);
+	print(s);
+	return x + 1 - 1 * 2 / 1 % 2;
+}
+
+func main() {
+}

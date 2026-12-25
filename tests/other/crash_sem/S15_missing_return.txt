@@ -1,0 +1,9 @@
+func num f() {
+}
+func num g(logic c) {
+    if c {
+        return 1;
+    }
+}
+func main() {
+}

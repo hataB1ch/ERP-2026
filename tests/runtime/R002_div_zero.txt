@@ -1,0 +1,6 @@
+func main() {
+    var num a = 10;
+    var num b = 0;
+    a = a / b;
+    println(a);
+}

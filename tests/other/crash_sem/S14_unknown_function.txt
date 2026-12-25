@@ -1,0 +1,4 @@
+func main() {
+    foo(1);
+    var num a = bar(2);
+}

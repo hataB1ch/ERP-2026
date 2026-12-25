@@ -1,0 +1,60 @@
+// Контрольный пример языка ERP-2026
+// Ввод: число и символ, например: 5 q
+
+func num fact(num n) {
+    if n <= 1 {
+        return 1;
+    }
+    return n * fact(n - 1);
+}
+
+func report(symb tag, num val) {
+    if val < 0 {
+        return;
+    }
+    print(tag);
+    print(':');
+    println(val);
+}
+
+func main() {
+    var num n;
+    var symb ch;
+    read(n);
+    read(ch);
+
+    var num a = 0x1F;
+    var num b = 5;
+    var text msg = "Привет, " + "ERP";
+    var logic ok = (a > b and a != 0) or not false;
+
+    println(msg);
+    println((a + b) * 2 - a / b + a % b);
+    println(-b);
+    println(ok);
+
+    b = inc b;
+    dec b;
+    println(abs(-7) + pow(2, 4) + min(a, b) + max(a, b));
+    println(fact(n));
+    println(leng(msg) + code(ch));
+    println(sign(code('A') + 1));
+
+    if ch >= 'a' and ch <= 'z' {
+        println("low");
+    } else {
+        println("other");
+    }
+
+    var num i = 0;
+    while true {
+        inc i;
+        if i < 3 {
+            continue;
+        }
+        if i == n {
+            break;
+        }
+    }
+    report('i', i);
+}

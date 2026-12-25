@@ -1,0 +1,4 @@
+func main() {
+    var num z = 0;
+    println(10 / z);
+}

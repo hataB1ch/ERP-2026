@@ -1,0 +1,7 @@
+func main() {
+    var num a = 1;
+    if a > 1 {
+    } else {
+    } else {
+    }
+}

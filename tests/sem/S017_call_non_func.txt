@@ -1,0 +1,6 @@
+func f() {
+}
+func main() {
+    var num f = 1;
+    f();
+}

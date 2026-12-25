@@ -1,0 +1,6 @@
+func main() {
+    var num a = 0;
+    do {
+        inc a;
+    } while a < 3;
+}

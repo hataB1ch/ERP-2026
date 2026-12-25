@@ -1,0 +1,14 @@
+func num f() {
+    return "a";
+}
+func logic g() {
+    return 1;
+}
+func text h() {
+    return 'a';
+}
+func symb k() {
+    return true;
+}
+func main() {
+}

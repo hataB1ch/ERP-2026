@@ -1,0 +1,3 @@
+var num g = 1;
+func main() {
+}

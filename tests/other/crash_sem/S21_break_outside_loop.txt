@@ -1,0 +1,7 @@
+func main() {
+    break;
+    if true {
+        continue;
+    }
+    break;
+}

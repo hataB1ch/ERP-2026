@@ -1,0 +1,4 @@
+func main() {
+    var symb a = 'ab';
+    var symb b = 'abc';
+}

@@ -1,0 +1,5 @@
+func main() {
+    var num my$var;
+    var num my.var;
+    var num сумма;
+}

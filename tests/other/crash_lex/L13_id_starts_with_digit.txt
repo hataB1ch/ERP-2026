@@ -1,0 +1,4 @@
+func main() {
+    var num 2step = 1;
+    var num 3_x;
+}

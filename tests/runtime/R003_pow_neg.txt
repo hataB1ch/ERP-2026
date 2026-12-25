@@ -1,0 +1,4 @@
+func main() {
+    var num a = pow(2, -1);
+    println(a);
+}

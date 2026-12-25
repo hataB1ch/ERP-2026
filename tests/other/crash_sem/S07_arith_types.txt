@@ -1,0 +1,9 @@
+func main() {
+    var num a = 1;
+    var symb c = 'x';
+    var logic f = true;
+    var num r1 = a + c;
+    var num r2 = f * 2;
+    var num r3 = a - "x";
+    var symb r4 = c + c;
+}

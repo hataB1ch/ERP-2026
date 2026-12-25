@@ -1,0 +1,25 @@
+﻿Сборка начата 13.12.2026 14:36:08.
+Уровень детализации журнала: Normal.     1>Проект "D:\bstu\КПО\ERP-2026\ERP-2026\ERP2026Lib\ERP2026Lib.vcxproj" в узле 2 (целевые объекты Build).
+     1>PrepareForBuild:
+         Структурированный вывод включен. Форматирование диагностики компилятора будет отражать иерархию ошибок. Подробнее см. https://aka.ms/cpp/structured-output.
+       InitializeBuildStatus:
+         Создание "Debug\ERP2026Lib.tlog\unsuccessfulbuild", так как было задано "AlwaysCreate".
+         Обращение к "Debug\ERP2026Lib.tlog\unsuccessfulbuild".
+       ClCompile:
+         D:\VS\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\CL.exe /c /Zi /nologo /W4 /WX- /diagnostics:column /Od /Oy- /D WIN32 /D _DEBUG /D _LIB /D _UNICODE /D UNICODE /Gm- /EHsc /MDd /GS- /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /permissive- /Fo"Debug\\" /Fd"D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026Lib.pdb" /external:W4 /Gd /TP /analyze- /FC /errorReport:prompt /source-charset:.1251 /execution-charset:.1251 /Zl ERP2026Lib.cpp
+         ERP2026Lib.cpp
+       Lib:
+         D:\VS\Community\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\Lib.exe /OUT:"D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026Lib.lib" /NOLOGO /NODEFAULTLIB /MACHINE:X86 Debug\ERP2026Lib.obj
+         ERP2026Lib.vcxproj -> D:\bstu\КПО\ERP-2026\ERP-2026\Debug\ERP2026Lib.lib
+       TlogCleanup:
+         Следующие элементы будут удалены из tlogs, так как они были удалены из проекта или сборки: d:\bstu\kpo_course_project\ERP2026_clean\ERP2026Lib\ERP2026Lib.cpp.
+       FinalizeBuildStatus:
+         Файл "Debug\ERP2026Lib.tlog\unsuccessfulbuild" удаляется.
+         Обращение к "Debug\ERP2026Lib.tlog\ERP2026Lib.lastbuildstate".
+     1>Сборка проекта "D:\bstu\КПО\ERP-2026\ERP-2026\ERP2026Lib\ERP2026Lib.vcxproj" завершена (целевые объекты Build).
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:00.87

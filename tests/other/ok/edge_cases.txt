@@ -1,0 +1,25 @@
+func num get42() {
+    return 42;
+}
+func num sub3(num a, num b, num c) {
+    return a - b - c;
+}
+func main() {
+    if true {
+        var text get42 = "shadow";
+        println(get42);
+    }
+    println(get42());
+    println(sub3(20, 5, 2));
+    if true {
+        var num x = -32767 - 1;
+        println(x);
+        println(x % -1);
+    }
+    if true {
+        var text x = "sib";
+        println(x + "!");
+    }
+    println(pow(-2, 3));
+    println(pow(5, 0));
+}
